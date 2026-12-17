@@ -20,11 +20,11 @@ public class SimpleTextEditor {
                     history.push(text.toString());
                     text.delete(text.length() - k, text.length());
                     break;
-                case 3: // pritn
+                case 3: // print
                     int printIndex = scanner.nextInt();
                     System.out.println(text.charAt(printIndex - 1));
                     break;
-                case 4:
+                case 4: //undo
                     if (!history.isEmpty()) {
                         text = new StringBuilder(history.pop());
                     }

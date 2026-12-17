@@ -1,5 +1,6 @@
 package Week3;
 import java.util.*;
+import edu.princeton.cs.algs4.Stack;
 public class EqualStacks {
     public static int equalStacks(List<Integer> h1, List<Integer> h2, List<Integer> h3){
         int sum1 = 0;
